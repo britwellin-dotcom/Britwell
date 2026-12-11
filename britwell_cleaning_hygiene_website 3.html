@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRITWELL | Pure Hygiene. Everyday Shine. — Ranchi</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+            },
+            fresh: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+  <!-- Toast Notification Banner (Replaces alert()) -->
+  <div id="toast-container" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 pointer-events-none w-11/12 max-w-md"></div>
+
+  <!-- Top Utility Bar -->
+  <div class="bg-brand-900 text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-fresh-500 animate-pulse"></span>
+        <span>Supplying Homes, Retail Shops & Institutions across <strong>Upper Bazar, Ranchi</strong></span>
+      </div>
+      <div class="flex items-center gap-4 text-brand-100">
+        <a href="tel:+919771712100" class="hover:text-white transition font-medium">+91 97717 12100</a>
+        <span class="hidden sm:inline">|</span>
+        <a href="mailto:britwell.in@gmail.com" class="hidden sm:inline hover:text-white transition">britwell.in@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brand-600 to-fresh-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+          <!-- Sparkle / Drop SVG Icon -->
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-3.5 4.8-6 8.1-6 11.2A6 6 0 0018 14.2C18 11.1 15.5 7.8 12 3z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 4v3m1.5-1.5h-3M5 7v2m1-1H4" />
+          </svg>
+        </div>
+        <div>
+          <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-brand-900 block leading-none">BRITWELL</span>
+          <span class="text-[11px] sm:text-xs font-medium text-fresh-600 tracking-wide">Pure Hygiene. Everyday Shine.</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="#products" class="hover:text-brand-600 transition">Products</a>
+        <a href="#why-britwell" class="hover:text-brand-600 transition">Why Britwell</a>
+        <a href="#bulk-inquiry" class="hover:text-brand-600 transition">Wholesale & Bulk</a>
+        <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
+      </nav>
+
+      <!-- Action Buttons (WhatsApp + Cart) -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="https://wa.me/919771712100?text=Hello%20BRITWELL%2C%20I%20would%20like%20to%20know%20more%20about%20your%20cleaning%20products." target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-fresh-50 text-fresh-700 hover:bg-fresh-100 font-semibold text-sm transition border border-fresh-200">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span>Chat</span>
+        </a>
+
+        <!-- Cart Button -->
+        <button id="open-cart-btn" type="button"
+                class="relative inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+          </svg>
+          <span class="hidden sm:inline">Order List</span>
+          <span id="cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold bg-fresh-500 text-white rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-brand-50 via-white to-fresh-50 border-b border-slate-200/70">
+    <!-- Subtle Decorative Background Circles -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-200/30 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-fresh-100/50 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 text-brand-800 text-xs sm:text-sm font-semibold shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-fresh-500"></span>
+            <span>Trusted Hygiene & Cleaning Solutions • Ranchi, Jharkhand</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.12]">
+            Powerful Cleaning for <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-700 to-fresh-600">Spotless Homes</span> & Workplaces.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            From sparkling floors and germ-free bathrooms to grease-cutting dishwash gels and gentle hand washes—<strong>BRITWELL</strong> delivers high-performance hygiene products in convenient home packs and bulk cans.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+            <a href="#products" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-semibold text-base shadow-lg shadow-brand-700/20 transition text-center">
+              Explore Product Range
+            </a>
+            <a href="#bulk-inquiry" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-base border border-slate-300 shadow-sm transition text-center">
+              Retail & Bulk Supply
+            </a>
+          </div>
+
+          <!-- Trust Metrics -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="text-xl sm:text-2xl font-extrabold text-brand-900">99.9%</p>
+              <p class="text-xs sm:text-sm text-slate-500">Germ Protection</p>
+            </div>
+            <div>
+              <p class="text-xl sm:text-2xl font-extrabold text-brand-900">500ml–5L</p>
+              <p class="text-xs sm:text-sm text-slate-500">Home & Bulk Packs</p>
+            </div>
+            <div>
+              <p class="text-xl sm:text-2xl font-extrabold text-fresh-600">Ranchi</p>
+              <p class="text-xs sm:text-sm text-slate-500">Direct Local Dispatch</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-100 relative">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-fresh-600">Complete Hygiene Lineup</span>
+                <h2 class="text-lg font-bold text-slate-900">BRITWELL Essentials</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold">Direct Order</span>
+            </div>
+
+            <!-- Vector Product Lineup Illustration -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-6">
+              <!-- Floor Cleaner Mini Card -->
+              <div class="bg-amber-50/70 border border-amber-100 rounded-2xl p-3 text-center">
+                <svg class="w-12 h-16 mx-auto mb-2" viewBox="0 0 64 84" fill="none">
+                  <rect x="24" y="4" width="16" height="8" rx="2" fill="#0369a1"/>
+                  <path d="M20 14h24l6 14v46a6 6 0 01-6 6H20a6 6 0 01-6-6V28l6-14z" fill="#f59e0b"/>
+                  <rect x="18" y="34" width="28" height="26" rx="4" fill="#ffffff"/>
+                  <circle cx="32" cy="47" r="7" fill="#fef3c7"/>
+                </svg>
+                <p class="text-xs font-bold text-slate-800">Floor Cleaner</p>
+                <p class="text-[11px] text-slate-500">Citrus & Pine</p>
+              </div>
+
+              <!-- Hand Wash Mini Card -->
+              <div class="bg-emerald-50/70 border border-emerald-100 rounded-2xl p-3 text-center">
+                <svg class="w-12 h-16 mx-auto mb-2" viewBox="0 0 64 84" fill="none">
+                  <path d="M26 6h14v4H34v6h-4v-6h-4V6z" fill="#0f172a"/>
+                  <rect x="18" y="18" width="28" height="58" rx="10" fill="#10b981"/>
+                  <rect x="21" y="34" width="22" height="24" rx="4" fill="#ffffff"/>
+                  <path d="M32 40c-2.5 3.5-4 5.5-4 7.5a4 4 0 008 0c0-2-1.5-4-4-7.5z" fill="#10b981"/>
+                </svg>
+                <p class="text-xs font-bold text-slate-800">Hand Wash</p>
+                <p class="text-[11px] text-slate-500">Soft & Safe</p>
+              </div>
+
+              <!-- Glass & Utensil Mini Card -->
+              <div class="bg-sky-50/70 border border-sky-100 rounded-2xl p-3 text-center">
+                <svg class="w-12 h-16 mx-auto mb-2" viewBox="0 0 64 84" fill="none">
+                  <path d="M22 8h20l3 6H19l3-6z" fill="#0284c7"/>
+                  <rect x="27" y="14" width="10" height="6" fill="#38bdf8"/>
+                  <path d="M18 20h28l4 16v38a6 6 0 01-6 6H20a6 6 0 01-6-6V36l4-16z" fill="#0ea5e9"/>
+                  <rect x="18" y="36" width="28" height="22" rx="4" fill="#ffffff"/>
+                  <path d="M27 47l4-4 4 4-4 4-4-4z" fill="#0ea5e9"/>
+                </svg>
+                <p class="text-xs font-bold text-slate-800">Glass & Dish</p>
+                <p class="text-[11px] text-slate-500">Streak-Free</p>
+              </div>
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl p-4 flex items-center justify-between gap-3 border border-slate-200/70">
+              <div>
+                <p class="text-xs text-slate-500 font-medium">Instant WhatsApp Ordering</p>
+                <p class="text-sm font-bold text-slate-900">Select packs & send list in 1 click</p>
+              </div>
+              <a href="#products" class="px-4 py-2 rounded-xl bg-fresh-600 hover:bg-fresh-700 text-white text-xs font-bold transition shrink-0">
+                Start Order →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <section id="products" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Our Product Catalog</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Hygiene & Cleaning Solutions</h2>
+        <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base">
+          Choose your pack size (500ml, 1L, or 5L value cans) and add items to your order list for quick WhatsApp or email dispatch from Ranchi.
+        </p>
+      </div>
+
+      <!-- Search Input -->
+      <div class="w-full md:w-72 relative">
+        <input id="search-input" type="text" placeholder="Search floor, glass, hand wash..."
+               class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 shadow-sm" />
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div id="category-filters" class="flex items-center gap-2 overflow-x-auto pb-4 mb-6 no-scrollbar">
+      <!-- Dynamically populated by JS -->
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      <!-- Dynamically populated by JS -->
+    </div>
+
+    <!-- Empty Search State -->
+    <div id="empty-state" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-200">
+      <p class="text-lg font-bold text-slate-800">No matching products found</p>
+      <p class="text-sm text-slate-500 mt-1">Try clearing your search or selecting "All Products".</p>
+      <button id="reset-filters-btn" type="button" class="mt-4 px-5 py-2.5 rounded-xl bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700 transition cursor-pointer">
+        Show All Products
+      </button>
+    </div>
+  </section>
+
+  <!-- Why Britwell Section -->
+  <section id="why-britwell" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-fresh-600">Why Choose BRITWELL</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Engineered for Everyday Cleanliness</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Balanced formulations designed to clean effectively without harsh fumes or surface damage.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-300 transition">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Tough on Germs & Grease</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Active cleaning agents lift stubborn stains, soap scum, and kitchen grease on the very first wipe.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-300 transition">
+          <div class="w-12 h-12 rounded-xl bg-fresh-100 text-fresh-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Gentle on Hands & Surfaces</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            pH-balanced hand wash and utensil gels protect skin softness while keeping tiles, marble, and glass shining.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-300 transition">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Home & Bulk Sizes</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Available in handy 500ml & 1L bottles for daily home use, plus economical 5L cans for offices, hotels, and clinics.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-300 transition">
+          <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Ranchi Local Supply</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Based in Upper Bazar, Ranchi, ensuring reliable stock availability and rapid delivery across Jharkhand.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bulk & Retail Distributor Inquiry Section -->
+  <section id="bulk-inquiry" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-gradient-to-br from-brand-900 via-brand-800 to-slate-900 rounded-3xl overflow-hidden shadow-2xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <!-- Left Info -->
+        <div class="lg:col-span-5 p-8 sm:p-10 lg:p-12 text-white flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-fresh-400 text-xs font-bold uppercase tracking-wider mb-4">
+              Retailers • Hotels • Offices
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight">
+              Partner with BRITWELL for Wholesale & Bulk Orders
+            </h2>
+            <p class="text-brand-100 text-sm sm:text-base mt-3 leading-relaxed">
+              Running a kirana store, supermarket, restaurant, school, or hospital in Ranchi? Get direct wholesale pricing and regular restocking from Upper Bazar.
+            </p>
+          </div>
+
+          <div class="space-y-4 mt-8 pt-8 border-t border-white/15 text-sm">
+            <div class="flex items-start gap-3">
+              <span class="text-fresh-400 font-bold">📍</span>
+              <div>
+                <p class="font-semibold text-white">Head Office & Dispatch</p>
+                <p class="text-brand-200">Upper Bazar, Ranchi, Jharkhand</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-fresh-400 font-bold">📞</span>
+              <div>
+                <p class="font-semibold text-white">Direct Sales & WhatsApp</p>
+                <p class="text-brand-200">
+                  <a href="tel:+919771712100" class="hover:underline">+91 97717 12100</a> /
+                  <a href="tel:+917601898851" class="hover:underline">+91 76018 98851</a>
+                </p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-fresh-400 font-bold">✉️</span>
+              <div>
+                <p class="font-semibold text-white">Email Quotations</p>
+                <p class="text-brand-200"><a href="mailto:britwell.in@gmail.com" class="hover:underline">britwell.in@gmail.com</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form -->
+        <div class="lg:col-span-7 bg-white p-8 sm:p-10 lg:p-12">
+          <h3 class="text-xl font-bold text-slate-900 mb-1">Request a Bulk / Retail Quote</h3>
+          <p class="text-sm text-slate-500 mb-6">Send your requirements directly via WhatsApp or Email.</p>
+
+          <form id="bulk-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inq-name" class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
+                <input id="inq-name" type="text" required placeholder="e.g., Rajesh Kumar"
+                       class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </div>
+              <div>
+                <label for="inq-business" class="block text-xs font-semibold text-slate-700 mb-1">Shop / Organization Name</label>
+                <input id="inq-business" type="text" placeholder="e.g., Sharma General Store"
+                       class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inq-phone" class="block text-xs font-semibold text-slate-700 mb-1">Phone / WhatsApp Number *</label>
+                <input id="inq-phone" type="tel" required placeholder="e.g., 98350 XXXXX"
+                       class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </div>
+              <div>
+                <label for="inq-type" class="block text-xs font-semibold text-slate-700 mb-1">Buyer Type</label>
+                <select id="inq-type" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                  <option value="Retail Shop / Distributor">Retail Shop / Distributor</option>
+                  <option value="Hotel / Restaurant / Cafe">Hotel / Restaurant / Cafe</option>
+                  <option value="Office / School / Hospital">Office / School / Hospital</option>
+                  <option value="Household Bulk Order">Household Bulk Order</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="inq-message" class="block text-xs font-semibold text-slate-700 mb-1">Products & Quantities Needed *</label>
+              <textarea id="inq-message" rows="3" required placeholder="e.g., 20L Floor Cleaner, 10 bottles Hand Wash 500ml, 15 bottles Utensil Cleaner..."
+                        class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <button type="submit" data-channel="whatsapp"
+                      class="flex-1 py-3 px-5 rounded-xl bg-fresh-600 hover:bg-fresh-700 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+                Send Inquiry via WhatsApp
+              </button>
+              <button type="button" id="bulk-email-btn"
+                      class="flex-1 py-3 px-5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+                Send Inquiry via Email
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-slate-900 text-slate-300 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
+        <!-- Brand Column -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-fresh-500 flex items-center justify-center text-white font-bold">B</div>
+            <span class="text-xl font-extrabold text-white tracking-tight">BRITWELL</span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Pure Hygiene. Everyday Shine. Quality floor cleaners, bathroom cleaners, utensil gels, hand washes, and glass cleaners crafted for homes and businesses.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Product Range</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#products" class="hover:text-white transition">Disinfectant Floor Cleaner</a></li>
+            <li><a href="#products" class="hover:text-white transition">Heavy-Duty Bathroom Cleaner</a></li>
+            <li><a href="#products" class="hover:text-white transition">Grease-Cutting Utensil Cleaner</a></li>
+            <li><a href="#products" class="hover:text-white transition">Moisturizing Liquid Hand Wash</a></li>
+            <li><a href="#products" class="hover:text-white transition">Streak-Free Glass Cleaner</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact Us</h4>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2.5">
+              <span class="text-fresh-400">📍</span>
+              <span>Upper Bazar, Ranchi, Jharkhand, India</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-fresh-400">📞</span>
+              <div class="flex flex-wrap gap-x-2">
+                <a href="tel:+919771712100" class="text-white hover:text-brand-400 font-medium">+91 97717 12100</a>
+                <span>|</span>
+                <a href="tel:+917601898851" class="hover:text-brand-400">+91 76018 98851</a>
+              </div>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-fresh-400">✉️</span>
+              <a href="mailto:britwell.in@gmail.com" class="text-white hover:text-brand-400 font-medium">britwell.in@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+        <p>© <span id="current-year"></span> BRITWELL Hygiene & Cleaning Products. All rights reserved.</p>
+        <p>Upper Bazar, Ranchi, Jharkhand</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Order Cart Drawer -->
+  <div id="cart-drawer-backdrop" class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-200"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-2xl z-50 translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div>
+        <h3 class="text-lg font-extrabold text-slate-900">Your BRITWELL Order List</h3>
+        <p class="text-xs text-slate-500">Review items and send directly on WhatsApp or Email</p>
+      </div>
+      <button id="close-cart-btn" type="button" class="p-2 rounded-xl text-slate-500 hover:bg-slate-200/70 hover:text-slate-800 transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Drawer Items List -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+      <!-- Populated dynamically -->
+    </div>
+
+    <!-- Customer Delivery & Payment Form (Shown when cart has items) -->
+    <div id="checkout-details-section" class="hidden border-t border-slate-200 bg-white px-5 py-4 max-h-[48vh] overflow-y-auto space-y-3.5">
+      <div class="flex items-center justify-between">
+        <h4 class="text-xs font-extrabold uppercase tracking-wider text-brand-800">Delivery & Payment Details</h4>
+        <span class="text-[11px] text-slate-400">* Required</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <div>
+          <label for="cust-name" class="block text-[11px] font-semibold text-slate-700 mb-1">Full Name *</label>
+          <input id="cust-name" type="text" placeholder="Enter your name"
+                 class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        </div>
+        <div>
+          <label for="cust-phone" class="block text-[11px] font-semibold text-slate-700 mb-1">Contact Number *</label>
+          <input id="cust-phone" type="tel" placeholder="10-digit mobile number"
+                 class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        </div>
+      </div>
+
+      <div>
+        <label for="cust-email" class="block text-[11px] font-semibold text-slate-700 mb-1">Email ID (for Order Receipt)</label>
+        <input id="cust-email" type="email" placeholder="you@example.com"
+               class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-brand-500" />
+      </div>
+
+      <div>
+        <label for="cust-address" class="block text-[11px] font-semibold text-slate-700 mb-1">Complete Delivery Address & Pincode *</label>
+        <textarea id="cust-address" rows="2" placeholder="House/Shop No., Street, Landmark, City, Pincode"
+                  class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+      </div>
+
+      <!-- Payment Method Selector -->
+      <div>
+        <span class="block text-[11px] font-semibold text-slate-700 mb-1.5">Choose Payment Method *</span>
+        <div class="grid grid-cols-3 gap-2" id="payment-method-group">
+          <button type="button" data-payment="UPI (GPay / PhonePe / Paytm)"
+                  class="payment-option-btn active-payment p-2.5 rounded-xl border-2 border-brand-600 bg-brand-50 text-brand-900 text-left transition cursor-pointer">
+            <span class="block text-xs font-extrabold">UPI</span>
+            <span class="block text-[10px] text-slate-600 leading-tight mt-0.5">GPay / PhonePe</span>
+          </button>
+
+          <button type="button" data-payment="Cash on Delivery (COD)"
+                  class="payment-option-btn p-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 hover:border-brand-400 text-left transition cursor-pointer">
+            <span class="block text-xs font-extrabold">Cash (COD)</span>
+            <span class="block text-[10px] text-slate-500 leading-tight mt-0.5">Pay on delivery</span>
+          </button>
+
+          <button type="button" data-payment="Debit / Credit Card"
+                  class="payment-option-btn p-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 hover:border-brand-400 text-left transition cursor-pointer">
+            <span class="block text-xs font-extrabold">Card</span>
+            <span class="block text-[10px] text-slate-500 leading-tight mt-0.5">Debit / Credit</span>
+          </button>
+        </div>
+
+        <!-- Dynamic Payment Info Hint -->
+        <div id="payment-info-box" class="mt-2 p-2.5 rounded-xl bg-fresh-50 border border-fresh-200 text-[11px] text-fresh-800">
+          <strong>UPI Payment:</strong> Pay easily via GPay, PhonePe, or Paytm on <strong>+91 97717 12100</strong> after order confirmation.
+        </div>
+      </div>
+    </div>
+
+    <!-- Drawer Footer -->
+    <div id="cart-footer" class="p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-slate-600 font-medium">Estimated Subtotal</span>
+        <span id="cart-subtotal" class="text-lg font-extrabold text-slate-900">₹0</span>
+      </div>
+      <p class="text-[11px] text-slate-500">Order & payment confirmation will be sent directly to BRITWELL.</p>
+
+      <div class="grid grid-cols-1 gap-2.5 pt-1">
+        <button id="checkout-whatsapp-btn" type="button"
+                class="w-full py-3 px-4 rounded-xl bg-fresh-600 hover:bg-fresh-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+          <span>Confirm & Send Order on WhatsApp</span>
+        </button>
+        <div class="grid grid-cols-2 gap-2">
+          <button id="checkout-email-btn" type="button"
+                  class="py-2.5 px-3 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-semibold text-xs transition cursor-pointer">
+            Send via Email
+          </button>
+          <button id="copy-order-btn" type="button"
+                  class="py-2.5 px-3 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold text-xs transition cursor-pointer">
+            Copy Order Details
+          </button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Application Script -->
+  <script>
+    /**
+     * ============================================================================
+     * BRITWELL SCALABLE PRODUCT DATABASE
+     * ============================================================================
+     * HOW TO ADD NEW PRODUCTS IN THE FUTURE:
+     * Simply copy any object inside `productsData`, paste it at the bottom of the
+     * array, update the `id`, `name`, `category`, `tagline`, `description`,
+     * `variants` (pack sizes & prices), `bottleTheme`, and set `comingSoon: false`
+     * (or `true` for upcoming launches). The website UI & filters update automatically!
+     */
+    const BRAND_CONFIG = {
+      name: "BRITWELL",
+      primaryPhone: "919771712100",
+      displayPrimaryPhone: "+91 97717 12100",
+      secondaryPhone: "+91 76018 98851",
+      email: "britwell.in@gmail.com",
+      location: "Upper Bazar, Ranchi, Jharkhand"
+    };
+
+    const productsData = [
+      {
+        id: "floor-cleaner",
+        name: "BRITWELL Disinfectant Floor Cleaner",
+        category: "Floor Care",
+        badge: "Bestseller",
+        comingSoon: false,
+        tagline: "Citrus & Pine Freshness • 99.9% Germ Kill",
+        description: "Removes tough dirt, food spills, and germs while leaving marble, tile, and granite floors sparkling with a long-lasting fresh aroma.",
+        variants: [
+          { size: "500 ml", price: 85 },
+          { size: "1 Litre", price: 155 },
+          { size: "5 Litre Can", price: 620 }
+        ],
+        bottleType: "can",
+        accentColor: "#f59e0b",
+        bgTint: "bg-amber-50/70"
+      },
+      {
+        id: "bathroom-cleaner",
+        name: "BRITWELL Heavy-Duty Bathroom Cleaner",
+        category: "Bathroom Care",
+        badge: "Tough Stain Formula",
+        comingSoon: false,
+        tagline: "Removes Hard Water Scales & Soap Scum",
+        description: "Thick clinging formula designed for bathroom tiles, washbasins, taps, and floors. Eliminates yellow stains and odor effortlessly.",
+        variants: [
+          { size: "500 ml", price: 95 },
+          { size: "1 Litre", price: 175 },
+          { size: "5 Litre Can", price: 690 }
+        ],
+        bottleType: "angled",
+        accentColor: "#0284c7",
+        bgTint: "bg-sky-50/70"
+      },
+      {
+        id: "utensil-cleaner",
+        name: "BRITWELL Utensil & Dishwash Gel",
+        category: "Kitchen Care",
+        badge: "Lemon Power",
+        comingSoon: false,
+        tagline: "High-Foam Grease Cutter • Safe on Hands",
+        description: "Concentrated dishwashing gel infused with natural lemon extract. Cuts stubborn oil and burnt food residue with just a few drops.",
+        variants: [
+          { size: "500 ml", price: 90 },
+          { size: "1 Litre", price: 165 },
+          { size: "5 Litre Can", price: 640 }
+        ],
+        bottleType: "round",
+        accentColor: "#eab308",
+        bgTint: "bg-yellow-50/70"
+      },
+      {
+        id: "hand-wash",
+        name: "BRITWELL Moisturizing Liquid Hand Wash",
+        category: "Personal Hygiene",
+        badge: "Skin-Friendly pH",
+        comingSoon: false,
+        tagline: "Anti-Bacterial Protection with Soft Moisturizers",
+        description: "Rich lathering liquid hand wash that protects against everyday germs while keeping hands soft, hydrated, and delicately fragranced.",
+        variants: [
+          { size: "250 ml Pump", price: 75 },
+          { size: "750 ml Refill", price: 145 },
+          { size: "5 Litre Can", price: 590 }
+        ],
+        bottleType: "pump",
+        accentColor: "#10b981",
+        bgTint: "bg-emerald-50/70"
+      },
+      {
+        id: "glass-cleaner",
+        name: "BRITWELL Streak-Free Glass & Surface Cleaner",
+        category: "Surface Care",
+        badge: "2X Shine Boost",
+        comingSoon: false,
+        tagline: "Crystal-Clear Mirrors, Windows & Appliances",
+        description: "Fast-drying, ammonia-free shine booster for glass tables, mirrors, car windshields, TV screens, and laminated furniture.",
+        variants: [
+          { size: "500 ml Spray", price: 89 },
+          { size: "1 Litre Refill", price: 150 },
+          { size: "5 Litre Can", price: 580 }
+        ],
+        bottleType: "spray",
+        accentColor: "#0ea5e9",
+        bgTint: "bg-cyan-50/70"
+      },
+      {
+        id: "upcoming-range",
+        name: "BRITWELL Toilet Cleaner & Fabric Softener",
+        category: "Upcoming Range",
+        badge: "Launching Soon",
+        comingSoon: true,
+        tagline: "Expanding Our Hygiene Family",
+        description: "We are actively formulating new additions including Thick Toilet Bowl Cleaner, Fabric Conditioner, and Multi-Surface Sanitizer.",
+        variants: [
+          { size: "Pre-Book / Notify", price: 0 }
+        ],
+        bottleType: "angled",
+        accentColor: "#6366f1",
+        bgTint: "bg-indigo-50/60"
+      }
+    ];
+
+    // Application State
+    let selectedCategory = "All";
+    let searchQuery = "";
+    // Tracks selected variant index per product id
+    const selectedVariants = {};
+    productsData.forEach(p => { selectedVariants[p.id] = 0; });
+
+    // Cart items: [{ productId, variantIndex, qty }]
+    let cart = [];
+    let selectedPaymentMethod = "UPI (GPay / PhonePe / Paytm)";
+
+    // DOM Elements
+    const categoryFiltersEl = document.getElementById("category-filters");
+    const productGridEl = document.getElementById("product-grid");
+    const emptyStateEl = document.getElementById("empty-state");
+    const searchInputEl = document.getElementById("search-input");
+    const resetFiltersBtn = document.getElementById("reset-filters-btn");
+
+    const cartBadgeEl = document.getElementById("cart-badge");
+    const cartDrawerEl = document.getElementById("cart-drawer");
+    const cartBackdropEl = document.getElementById("cart-drawer-backdrop");
+    const cartItemsContainerEl = document.getElementById("cart-items-container");
+    const checkoutDetailsSectionEl = document.getElementById("checkout-details-section");
+    const cartSubtotalEl = document.getElementById("cart-subtotal");
+    const cartFooterEl = document.getElementById("cart-footer");
+    const paymentInfoBoxEl = document.getElementById("payment-info-box");
+
+    /**
+     * Custom Toast Message Helper (Never uses alert())
+     */
+    function showToast(message, type = "success") {
+      const container = document.getElementById("toast-container");
+      const toast = document.createElement("div");
+      const bgClass = type === "success" ? "bg-slate-900 text-white border-fresh-500" : "bg-brand-800 text-white border-brand-400";
+      toast.className = `${bgClass} border-l-4 px-4 py-3 rounded-xl shadow-xl text-sm font-medium flex items-center justify-between gap-3 transition-all duration-300 translate-y-2 opacity-0`;
+      toast.innerHTML = `<span>${message}</span>`;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove("translate-y-2", "opacity-0");
+      });
+
+      setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-2");
+        setTimeout(() => toast.remove(), 300);
+      }, 2800);
+    }
+
+    /**
+     * Crisp SVG Bottle Artwork Generator (Zero external broken images)
+     */
+    function getBottleSVG(type, color) {
+      if (type === "pump") {
+        return `
+          <svg class="w-24 h-28 mx-auto drop-shadow-sm" viewBox="0 0 96 112" fill="none">
+            <path d="M40 10h22v6H52v10h-8V16h-4v-6z" fill="#1e293b"/>
+            <rect x="42" y="26" width="12" height="8" rx="2" fill="#cbd5e1"/>
+            <rect x="26" y="34" width="44" height="68" rx="14" fill="${color}"/>
+            <rect x="31" y="50" width="34" height="34" rx="6" fill="#ffffff"/>
+            <text x="48" y="65" text-anchor="middle" font-size="7" font-weight="800" fill="#0f172a">BRITWELL</text>
+            <path d="M48 70c-3 4-5 6.5-5 8.5a5 5 0 0010 0c0-2-2-4.5-5-8.5z" fill="${color}"/>
+          </svg>`;
+      }
+      if (type === "spray") {
+        return `
+          <svg class="w-24 h-28 mx-auto drop-shadow-sm" viewBox="0 0 96 112" fill="none">
+            <path d="M34 12h26l6 8H30l4-8z" fill="#0f172a"/>
+            <path d="M60 15h10v6H60z" fill="#38bdf8"/>
+            <rect x="41" y="20" width="14" height="10" fill="#94a3b8"/>
+            <path d="M30 30h36l6 20v50a8 8 0 01-8 8H32a8 8 0 01-8-8V50l6-20z" fill="${color}"/>
+            <rect x="29" y="54" width="38" height="34" rx="6" fill="#ffffff"/>
+            <text x="48" y="69" text-anchor="middle" font-size="7" font-weight="800" fill="#0f172a">BRITWELL</text>
+            <path d="M48 73l4 4-4 4-4-4 4-4z" fill="${color}"/>
+          </svg>`;
+      }
+      if (type === "angled") {
+        return `
+          <svg class="w-24 h-28 mx-auto drop-shadow-sm" viewBox="0 0 96 112" fill="none">
+            <path d="M42 8h12l4 14H38l4-14z" fill="#0f172a"/>
+            <path d="M32 22h32l8 22v56a8 8 0 01-8 8H32a8 8 0 01-8-8V44l8-22z" fill="${color}"/>
+            <rect x="29" y="52" width="38" height="36" rx="6" fill="#ffffff"/>
+            <text x="48" y="68" text-anchor="middle" font-size="7" font-weight="800" fill="#0f172a">BRITWELL</text>
+            <circle cx="48" cy="78" r="5" fill="${color}" fill-opacity="0.25"/>
+          </svg>`;
+      }
+      // Default handle bottle / can
+      return `
+        <svg class="w-24 h-28 mx-auto drop-shadow-sm" viewBox="0 0 96 112" fill="none">
+          <rect x="38" y="8" width="20" height="10" rx="3" fill="#0f172a"/>
+          <path d="M30 18h36l8 18v64a8 8 0 01-8 8H30a8 8 0 01-8-8V36l8-18z" fill="${color}"/>
+          <rect x="61" y="28" width="6" height="22" rx="3" fill="#ffffff" fill-opacity="0.45"/>
+          <rect x="28" y="48" width="40" height="38" rx="6" fill="#ffffff"/>
+          <text x="48" y="65" text-anchor="middle" font-size="7" font-weight="800" fill="#0f172a">BRITWELL</text>
+          <circle cx="48" cy="76" r="5.5" fill="${color}"/>
+        </svg>`;
+    }
+
+    /**
+     * Render Dynamic Category Filter Pills
+     */
+    function renderCategoryFilters() {
+      const categories = ["All", ...new Set(productsData.map(p => p.category))];
+      categoryFiltersEl.innerHTML = categories.map(cat => {
+        const isActive = selectedCategory === cat;
+        const activeClasses = isActive
+          ? "bg-brand-700 text-white border-brand-700 shadow-sm"
+          : "bg-white text-slate-600 border-slate-300 hover:border-brand-400 hover:text-brand-700";
+        return `
+          <button type="button" data-category="${cat}"
+                  class="category-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border whitespace-nowrap transition cursor-pointer ${activeClasses}">
+            ${cat}
+          </button>
+        `;
+      }).join("");
+
+      document.querySelectorAll(".category-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedCategory = btn.dataset.category;
+          renderCategoryFilters();
+          renderProducts();
+        });
+      });
+    }
+
+    /**
+     * Render Product Cards Grid
+     */
+    function renderProducts() {
+      const filtered = productsData.filter(product => {
+        const matchesCat = selectedCategory === "All" || product.category === selectedCategory;
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch = !q ||
+          product.name.toLowerCase().includes(q) ||
+          product.category.toLowerCase().includes(q) ||
+          product.description.toLowerCase().includes(q) ||
+          product.tagline.toLowerCase().includes(q);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        productGridEl.innerHTML = "";
+        emptyStateEl.classList.remove("hidden");
+        return;
+      }
+
+      emptyStateEl.classList.add("hidden");
+
+      productGridEl.innerHTML = filtered.map(product => {
+        const activeVarIdx = selectedVariants[product.id] || 0;
+        const activeVariant = product.variants[activeVarIdx];
+
+        const variantPills = product.variants.map((v, idx) => {
+          const isSelected = idx === activeVarIdx;
+          const style = isSelected
+            ? "bg-brand-700 text-white border-brand-700"
+            : "bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-400";
+          return `
+            <button type="button" data-product="${product.id}" data-variant="${idx}"
+                    class="variant-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer ${style}">
+              ${v.size}
+            </button>
+          `;
+        }).join("");
+
+        return `
+          <article class="bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group">
+            <!-- Top Illustration Area -->
+            <div class="${product.bgTint} p-6 relative border-b border-slate-100">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">${product.category}</span>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${product.comingSoon ? 'bg-indigo-100 text-indigo-700' : 'bg-white text-brand-800 shadow-2xs'}">
+                  ${product.badge}
+                </span>
+              </div>
+              <div class="py-2 group-hover:scale-105 transition-transform duration-300">
+                ${getBottleSVG(product.bottleType, product.accentColor)}
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-extrabold text-slate-900 leading-snug">${product.name}</h3>
+                <p class="text-xs font-semibold text-fresh-700 mt-1">${product.tagline}</p>
+                <p class="text-sm text-slate-600 mt-3 leading-relaxed">${product.description}</p>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100">
+                <!-- Pack Size Selector -->
+                <div class="mb-4">
+                  <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Select Pack Size</span>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${variantPills}
+                  </div>
+                </div>
+
+                <!-- Price & Action -->
+                <div class="flex items-center justify-between gap-3">
+                  <div>
+                    ${product.comingSoon
+                      ? `<span class="text-sm font-bold text-indigo-700">Coming Soon</span>`
+                      : `<span class="text-xs text-slate-400 block">MRP / Pack</span>
+                         <span class="text-xl font-extrabold text-slate-900">₹${activeVariant.price}</span>`
+                    }
+                  </div>
+
+                  ${product.comingSoon
+                    ? `<a href="https://wa.me/${BRAND_CONFIG.primaryPhone}?text=${encodeURIComponent('Hello BRITWELL, please notify me when your upcoming Toilet Cleaner & Fabric Softener range launches!')}"
+                          target="_blank" rel="noopener noreferrer"
+                          class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+                         Notify Me on WhatsApp
+                       </a>`
+                    : `<button type="button" data-add-id="${product.id}"
+                               class="add-to-cart-btn px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 active:scale-95 text-white text-xs sm:text-sm font-bold shadow-sm transition flex items-center gap-1.5 cursor-pointer">
+                         <span>+ Add to Order</span>
+                       </button>`
+                  }
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      // Bind Variant Buttons
+      document.querySelectorAll(".variant-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const pid = btn.dataset.product;
+          const vIdx = parseInt(btn.dataset.variant, 10);
+          selectedVariants[pid] = vIdx;
+          renderProducts();
+        });
+      });
+
+      // Bind Add to Cart Buttons
+      document.querySelectorAll(".add-to-cart-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const pid = btn.dataset.addId;
+          const vIdx = selectedVariants[pid] || 0;
+          addToCart(pid, vIdx);
+        });
+      });
+    }
+
+    /**
+     * Cart Operations
+     */
+    function addToCart(productId, variantIndex) {
+      const existing = cart.find(item => item.productId === productId && item.variantIndex === variantIndex);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ productId, variantIndex, qty: 1 });
+      }
+      const product = productsData.find(p => p.id === productId);
+      const variant = product.variants[variantIndex];
+      updateCartUI();
+      showToast(`Added ${product.name} (${variant.size}) to order list`);
+    }
+
+    function updateCartQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      cartBadgeEl.textContent = totalItems;
+
+      if (cart.length === 0) {
+        cartItemsContainerEl.innerHTML = `
+          <div class="text-center py-14 px-4">
+            <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+              </svg>
+            </div>
+            <p class="font-bold text-slate-800">Your order list is empty</p>
+            <p class="text-xs text-slate-500 mt-1">Select pack sizes from our catalog to enter your delivery address & payment method.</p>
+          </div>
+        `;
+        checkoutDetailsSectionEl.classList.add("hidden");
+        cartFooterEl.classList.add("hidden");
+        return;
+      }
+
+      checkoutDetailsSectionEl.classList.remove("hidden");
+      cartFooterEl.classList.remove("hidden");
+      let subtotal = 0;
+
+      cartItemsContainerEl.innerHTML = cart.map((item, idx) => {
+        const product = productsData.find(p => p.id === item.productId);
+        const variant = product.variants[item.variantIndex];
+        const lineTotal = variant.price * item.qty;
+        subtotal += lineTotal;
+
+        return `
+          <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <p class="text-sm font-bold text-slate-900 truncate">${product.name}</p>
+              <p class="text-xs text-slate-500">${variant.size} • ₹${variant.price} each</p>
+              <p class="text-xs font-bold text-brand-700 mt-1">₹${lineTotal}</p>
+            </div>
+
+            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl p-1 shrink-0">
+              <button type="button" data-idx="${idx}" data-delta="-1"
+                      class="qty-btn w-7 h-7 rounded-lg hover:bg-slate-100 font-bold text-slate-700 transition cursor-pointer">−</button>
+              <span class="text-xs font-extrabold w-5 text-center">${item.qty}</span>
+              <button type="button" data-idx="${idx}" data-delta="1"
+                      class="qty-btn w-7 h-7 rounded-lg hover:bg-slate-100 font-bold text-slate-700 transition cursor-pointer">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      cartSubtotalEl.textContent = `₹${subtotal}`;
+
+      document.querySelectorAll(".qty-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          updateCartQty(parseInt(btn.dataset.idx, 10), parseInt(btn.dataset.delta, 10));
+        });
+      });
+    }
+
+    /**
+     * Payment Method Selection Logic
+     */
+    const paymentHints = {
+      "UPI (GPay / PhonePe / Paytm)": "<strong>UPI Payment:</strong> Pay easily via GPay, PhonePe, or Paytm on <strong>+91 97717 12100</strong> after order confirmation.",
+      "Cash on Delivery (COD)": "<strong>Cash on Delivery:</strong> Pay in cash when your BRITWELL order arrives at your doorstep.",
+      "Debit / Credit Card": "<strong>Debit / Credit Card:</strong> Pay securely via card link or POS machine upon delivery."
+    };
+
+    document.querySelectorAll(".payment-option-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedPaymentMethod = btn.dataset.payment;
+
+        document.querySelectorAll(".payment-option-btn").forEach(b => {
+          b.classList.remove("border-2", "border-brand-600", "bg-brand-50", "text-brand-900");
+          b.classList.add("border", "border-slate-300", "bg-white", "text-slate-700");
+        });
+
+        btn.classList.remove("border", "border-slate-300", "bg-white", "text-slate-700");
+        btn.classList.add("border-2", "border-brand-600", "bg-brand-50", "text-brand-900");
+
+        paymentInfoBoxEl.innerHTML = paymentHints[selectedPaymentMethod] || "";
+      });
+    });
+
+    /**
+     * Validate Customer Delivery Details Before Checkout
+     */
+    function validateCheckoutDetails() {
+      const name = document.getElementById("cust-name").value.trim();
+      const phone = document.getElementById("cust-phone").value.trim();
+      const address = document.getElementById("cust-address").value.trim();
+
+      if (!name) {
+        showToast("Please enter your Full Name.", "info");
+        document.getElementById("cust-name").focus();
+        return false;
+      }
+      if (!phone || phone.length < 10) {
+        showToast("Please enter a valid 10-digit Contact Number.", "info");
+        document.getElementById("cust-phone").focus();
+        return false;
+      }
+      if (!address) {
+        showToast("Please enter your Delivery Address & Pincode.", "info");
+        document.getElementById("cust-address").focus();
+        return false;
+      }
+      return true;
+    }
+
+    /**
+     * Build Formatted Order Text for WhatsApp / Email / Clipboard
+     */
+    function buildOrderSummaryText() {
+      const name = document.getElementById("cust-name").value.trim();
+      const phone = document.getElementById("cust-phone").value.trim();
+      const email = document.getElementById("cust-email").value.trim();
+      const address = document.getElementById("cust-address").value.trim();
+      const orderId = "BW-" + Math.floor(1000 + Math.random() * 9000);
+
+      let total = 0;
+      const lines = cart.map((item, i) => {
+        const product = productsData.find(p => p.id === item.productId);
+        const variant = product.variants[item.variantIndex];
+        const lineTotal = variant.price * item.qty;
+        total += lineTotal;
+        return `${i + 1}. ${product.name} (${variant.size}) x ${item.qty} = ₹${lineTotal}`;
+      });
+
+      return [
+        `*NEW ORDER — BRITWELL (${orderId})*`,
+        ``,
+        `*Customer Details:*`,
+        `• Name: ${name}`,
+        `• Phone: ${phone}`,
+        email ? `• Email: ${email}` : null,
+        `• Delivery Address: ${address}`,
+        `• Payment Method: ${selectedPaymentMethod}`,
+        ``,
+        `*Order Items:*`,
+        ...lines,
+        ``,
+        `*Total Payable: ₹${total}*`,
+        `Please confirm dispatch time.`
+      ].filter(Boolean).join("\n");
+    }
+
+    /**
+     * Drawer Open / Close Controls
+     */
+    function openCart() {
+      cartBackdropEl.classList.remove("hidden");
+      requestAnimationFrame(() => {
+        cartBackdropEl.classList.remove("opacity-0");
+        cartDrawerEl.classList.remove("translate-x-full");
+      });
+    }
+
+    function closeCart() {
+      cartBackdropEl.classList.add("opacity-0");
+      cartDrawerEl.classList.add("translate-x-full");
+      setTimeout(() => {
+        cartBackdropEl.classList.add("hidden");
+      }, 250);
+    }
+
+    document.getElementById("open-cart-btn").addEventListener("click", openCart);
+    document.getElementById("close-cart-btn").addEventListener("click", closeCart);
+    cartBackdropEl.addEventListener("click", closeCart);
+
+    // Checkout via WhatsApp
+    document.getElementById("checkout-whatsapp-btn").addEventListener("click", () => {
+      if (cart.length === 0) return;
+      if (!validateCheckoutDetails()) return;
+      const text = encodeURIComponent(buildOrderSummaryText());
+      window.open(`https://wa.me/${BRAND_CONFIG.primaryPhone}?text=${text}`, "_blank", "noopener,noreferrer");
+      showToast("Opening WhatsApp with your complete order & payment details!");
+    });
+
+    // Checkout via Email
+    document.getElementById("checkout-email-btn").addEventListener("click", () => {
+      if (cart.length === 0) return;
+      if (!validateCheckoutDetails()) return;
+      const subject = encodeURIComponent("New Product Order — BRITWELL");
+      const body = encodeURIComponent(buildOrderSummaryText());
+      window.location.href = `mailto:${BRAND_CONFIG.email}?subject=${subject}&body=${body}`;
+    });
+
+    // Copy Order List (Uses execCommand fallback for iframe compatibility)
+    document.getElementById("copy-order-btn").addEventListener("click", () => {
+      if (cart.length === 0) return;
+      if (!validateCheckoutDetails()) return;
+      const text = buildOrderSummaryText();
+      const tempArea = document.createElement("textarea");
+      tempArea.value = text;
+      tempArea.style.position = "fixed";
+      tempArea.style.opacity = "0";
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand("copy");
+        showToast("Order & delivery details copied to clipboard!");
+      } catch (err) {
+        showToast("Unable to copy automatically.", "info");
+      }
+      document.body.removeChild(tempArea);
+    });
+
+    // Search & Reset Handlers
+    searchInputEl.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderProducts();
+    });
+
+    resetFiltersBtn.addEventListener("click", () => {
+      selectedCategory = "All";
+      searchQuery = "";
+      searchInputEl.value = "";
+      renderCategoryFilters();
+      renderProducts();
+    });
+
+    // Bulk & Retail Inquiry Form Handlers
+    function getBulkInquiryMessage() {
+      const name = document.getElementById("inq-name").value.trim();
+      const business = document.getElementById("inq-business").value.trim();
+      const phone = document.getElementById("inq-phone").value.trim();
+      const type = document.getElementById("inq-type").value;
+      const message = document.getElementById("inq-message").value.trim();
+
+      return [
+        `Hello BRITWELL (Upper Bazar, Ranchi),`,
+        `New Wholesale / Bulk Inquiry:`,
+        `• Name: ${name}`,
+        business ? `• Shop/Org: ${business}` : null,
+        `• Phone: ${phone}`,
+        `• Buyer Type: ${type}`,
+        `• Requirement: ${message}`
+      ].filter(Boolean).join("\n");
+    }
+
+    document.getElementById("bulk-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const text = encodeURIComponent(getBulkInquiryMessage());
+      window.open(`https://wa.me/${BRAND_CONFIG.primaryPhone}?text=${text}`, "_blank", "noopener,noreferrer");
+      showToast("Opening WhatsApp with your bulk inquiry...");
+    });
+
+    document.getElementById("bulk-email-btn").addEventListener("click", () => {
+      const form = document.getElementById("bulk-form");
+      if (!form.reportValidity()) return;
+      const subject = encodeURIComponent("Wholesale / Bulk Quote Request — BRITWELL");
+      const body = encodeURIComponent(getBulkInquiryMessage());
+      window.location.href = `mailto:${BRAND_CONFIG.email}?subject=${subject}&body=${body}`;
+    });
+
+    // Initial Render
+    renderCategoryFilters();
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
